@@ -8,7 +8,6 @@ let itemArray = []
 let edit_id = null
 let objStr = localStorage.getItem('item')
 if (objStr != null) {
-
     itemArray = JSON.parse(objStr)
 }
 
